@@ -1,4 +1,4 @@
-The following basic metadata schema is intended for the initial OAM release in which data sources are limited to optical RGB (or max 3-band) vertical aerial imagery. These datasets must be provided in georeferenced format with accuracy level compliant with ASPRS standards (insert reference here). Imagery should preferably be orthorectified.
+The following basic metadata schema is intended for the initial OAM release in which data sources are limited to RGB vertical aerial imagery. These datasets must be provided in georeferenced format and imagery should preferably be orthorectified.
 
 |Metadata|Type|Description|Required|
 |---|:---:|---|:---:|
