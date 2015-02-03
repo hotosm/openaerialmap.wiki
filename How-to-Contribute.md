@@ -1,7 +1,7 @@
 Join the discussion on the mailing list  
 https://groups.google.com/a/hotosm.org/forum/#!forum/openaerialmap
 
-Tell us what you think OAM should be by answering the user requirements survey  
+Tell us how you currently use and share imagery by answering this survey  
 http://goo.gl/forms/kUK0nQ7wJh
 
 Propose new features and report issue on Github  
