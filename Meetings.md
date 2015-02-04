@@ -3,7 +3,7 @@ Time may vary (check the agendas), but normally at 18:00 UTC.
 Meetings are public and open to anyone, join us on the [HOT-OSM IRC Channel](https://kiwiirc.com/client/irc.oftc.net/hot)!
 
 **Project Meeting #3** - February 5, 2015  
-[Agenda](https://docs.google.com/document/d/1WNnh7P_AJotQoP1Z7gWLg8te0xn6JsZjtGv16zM9jnk/edit?usp=sharing)<br>
+[Agenda](https://docs.google.com/document/d/1bxv6gO4qWJyZ-J6BN2KZfS979O1UPFyg9oBUiHAtPCo/edit?usp=sharing)<br>
 
 **Project Meeting #2** - January 29, 2015  
 [Agenda](https://docs.google.com/document/d/1WNnh7P_AJotQoP1Z7gWLg8te0xn6JsZjtGv16zM9jnk/edit?usp=sharing)<br>
