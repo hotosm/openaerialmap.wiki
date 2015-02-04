@@ -4,7 +4,7 @@ https://groups.google.com/a/hotosm.org/forum/#!forum/openaerialmap
 Tell us how you currently use and share imagery by answering this survey  
 http://goo.gl/forms/kUK0nQ7wJh
 
-Propose new features and report issue on Github  
+Propose new features and report issues on Github  
 https://github.com/hotosm/OpenAerialMap/issues
 
 Help us squashing bugs and working on tasks   
