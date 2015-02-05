@@ -4,6 +4,7 @@ Meetings are public and open to anyone, join us on the [HOT-OSM IRC Channel](htt
 
 **Project Meeting #3** - February 5, 2015  
 [Agenda](https://docs.google.com/document/d/1bxv6gO4qWJyZ-J6BN2KZfS979O1UPFyg9oBUiHAtPCo/edit?usp=sharing)<br>
+[IRC LOG](http://wiki.openstreetmap.org/wiki/OpenAerialMap/Meeting_Feb_05,_2015)
 
 **Project Meeting #2** - January 29, 2015  
 [Agenda](https://docs.google.com/document/d/1WNnh7P_AJotQoP1Z7gWLg8te0xn6JsZjtGv16zM9jnk/edit?usp=sharing)<br>
