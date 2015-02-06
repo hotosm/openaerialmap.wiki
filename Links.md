@@ -1,11 +1,20 @@
 _A list of links to resources that may be relevant to OAM_
 
-# Concepts, Theory, Discussion #
-Distributed Tile Caching Model discussion at OSGeo  
+# Previous OAM Efforts and Discussion #
+OAM Implementation by Chris Schmidt on OSGeo  
+http://oam.osgeo.org/
+
+# Concepts and Theory #
+Distributed Tile Caching Model discussion at OSGeo (2010)  
 http://wiki.osgeo.org/wiki/Distributed_Tile_Caching_Model
 
 Other reference to the above distributed tile caching model  
 http://mappinghacks.com/projects/distributed-wms-cache.txt
+
+# Communities and People who might be Interested #
+Maptime  
+http://maptime.io/
+
 
 # Open Source Projects #
 Geo related plugins for CKAN  
