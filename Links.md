@@ -1,6 +1,6 @@
 _A list of links to resources that may be relevant to OAM_
 
-# Previous OAM Efforts and Discussion #
+# Previous OAM Efforts #
 OAM Implementation by Chris Schmidt on OSGeo  
 http://oam.osgeo.org/
 
