@@ -4,6 +4,13 @@ _A list of links to resources that may be relevant to OAM_
 OAM Implementation by Chris Schmidt on OSGeo  
 http://oam.osgeo.org/
 
+GutHub repository from the above project  
+https://github.com/oam/oam
+
+Drazen’s high level technical design  
+https://dodobas.github.io/OpenAerialMap
+
+
 # Concepts and Theory #
 Distributed Tile Caching Model discussion at OSGeo (2010)  
 http://wiki.osgeo.org/wiki/Distributed_Tile_Caching_Model
