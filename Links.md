@@ -18,7 +18,7 @@ http://wiki.osgeo.org/wiki/Distributed_Tile_Caching_Model
 Other reference to the above distributed tile caching model  
 http://mappinghacks.com/projects/distributed-wms-cache.txt
 
-# Communities and People who might be Interested #
+# Communities that might be Interested #
 Maptime  
 http://maptime.io/
 
