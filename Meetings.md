@@ -2,6 +2,9 @@ We hold weekly project meetings on Thursday.
 Time may vary (check each agenda), but normally at 18:00 UTC.  
 Meetings are public and open to anyone, join us on the [HOT-OSM IRC Channel](https://kiwiirc.com/client/irc.oftc.net/hot)!
 
+**Project Meeting #4** - February 12, 2015  
+[Agenda](https://docs.google.com/document/d/1_MpmyP3XJpREeDGIwUaZQ7OHoPYf6eua0FV5NZKHuh8/edit?usp=sharing)  
+
 **Project Meeting #3** - February 5, 2015  
 [Agenda](https://docs.google.com/document/d/1bxv6gO4qWJyZ-J6BN2KZfS979O1UPFyg9oBUiHAtPCo/edit?usp=sharing)<br>
 [IRC LOG](http://wiki.openstreetmap.org/wiki/OpenAerialMap/Meeting_Feb_05,_2015)
