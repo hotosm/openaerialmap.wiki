@@ -18,9 +18,13 @@ http://wiki.osgeo.org/wiki/Distributed_Tile_Caching_Model
 Other reference to the above distributed tile caching model  
 http://mappinghacks.com/projects/distributed-wms-cache.txt
 
-# Communities that might be Interested #
+# Communities that might be Interested in the Project#
 Maptime  
 http://maptime.io/
+
+MapAction
+http://www.mapaction.org/
+
 
 
 # Open Source Projects #
@@ -41,6 +45,9 @@ http://turfjs.org/
 
 GeoJSON  
 http://geojson.io/
+
+Landsat PDS (Planet, Amazon, USGS, Mapbox)  
+https://github.com/landsat-pds
 
 # Other Links #
 
