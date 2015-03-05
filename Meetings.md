@@ -1,6 +1,9 @@
 We hold weekly project meetings on Thursday.  
 Time may vary (check each agenda), but normally at 18:00 UTC.  
-Meetings are public and open to anyone, join us on the [HOT-OSM IRC Channel](https://kiwiirc.com/client/irc.oftc.net/hot)!
+Meetings are public and open to anyone, join us on the [HOT-OSM IRC Channel](https://kiwiirc.com/client/irc.oftc.net/hot)!  
+
+**Project Meeting #7** - March 5, 2015   
+[Agenda](https://docs.google.com/document/d/1vxKjn0LJAHGSEWCqdB9hPVWi8_i83xcqlA2BBFYY898/edit?usp=sharing)  
 
 **Project Meeting #6** - February 26, 2015   
 [Agenda](https://docs.google.com/document/d/1NomAhJdQZW7vU7zfFhB9rjBjCEaJWcrJEbJQj1f-pzI/edit?usp=sharing)  
