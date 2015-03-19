@@ -5,6 +5,7 @@ Alternative [Web IRC Client](http://irc.openstreetmap.org) in case the first lin
 
 **Project Meeting #8** - March 19, 2015   
 [Agenda](https://docs.google.com/document/d/1SoOaAu8IvvO-gPGorVe_IuxucUGEXnQo_LMR6OBAbak/edit?usp=sharing)  
+[IRC LOG](http://wiki.openstreetmap.org/wiki/OpenAerialMap/Meeting_Mar_19,_2015)
 
 **Project Meeting #7** - March 5, 2015   
 [Agenda](https://docs.google.com/document/d/1vxKjn0LJAHGSEWCqdB9hPVWi8_i83xcqlA2BBFYY898/edit?usp=sharing)  
