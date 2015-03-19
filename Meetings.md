@@ -1,6 +1,10 @@
 We hold weekly project meetings on Thursday.  
 Time may vary (check each agenda), but normally at 18:00 UTC.  
 Meetings are public and open to anyone, join us on the [HOT-OSM IRC Channel](https://kiwiirc.com/client/irc.oftc.net/hot)!  
+Alternative [Web IRC Client](http://irc.openstreetmap.org) in case the first link doesn't work (select #hot channel).  
+
+**Project Meeting #8** - March 19, 2015   
+[Agenda](https://docs.google.com/document/d/1SoOaAu8IvvO-gPGorVe_IuxucUGEXnQo_LMR6OBAbak/edit?usp=sharing)  
 
 **Project Meeting #7** - March 5, 2015   
 [Agenda](https://docs.google.com/document/d/1vxKjn0LJAHGSEWCqdB9hPVWi8_i83xcqlA2BBFYY898/edit?usp=sharing)  
