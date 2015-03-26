@@ -20,12 +20,12 @@ http://mappinghacks.com/projects/distributed-wms-cache.txt
 
 # Communities that might be Interested in the Project#
 Maptime  
-http://maptime.io/
+http://maptime.io
 
 MapAction
-http://www.mapaction.org/
+http://www.mapaction.org
 
-
+http://flightriot.com  
 
 # Open Source Projects #
 Geo related plugins for CKAN  
