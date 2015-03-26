@@ -55,3 +55,7 @@ http://ckan.org/2013/10/12/geospatial-update-mapbox-pycsw-and-ckan-at-foss4g/
 
 http://hddsexplorer.usgs.gov/
 
+http://cidportal.jrc.ec.europa.eu/imagearchive/main/
+
+
+
