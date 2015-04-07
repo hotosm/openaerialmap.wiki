@@ -1,6 +1,6 @@
 **Welcome to the OpenAerialMap wiki!**
 
-Let's use this place to coordinate work and collect resources for the project.
+Let's use this place to coordinate work and collect resources for the project. 
 
 **What OAM should be**
 * a Web map of the most-recent, highest-resolution open imagery available for any area
