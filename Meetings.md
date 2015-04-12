@@ -4,6 +4,7 @@ Meetings are public and open to anyone, join us on the [HOT-OSM IRC Channel](htt
 Alternative [Web IRC Client](http://irc.openstreetmap.org) in case the first link doesn't work (select #hot channel).  
 
 **Project Meeting #9** - April 9, 2015  
+[Agenda](https://groups.google.com/a/hotosm.org/forum/?hl=en#!topic/openaerialmap/3r6RkrrFdZQ)  
 [IRC LOG](http://wiki.openstreetmap.org/wiki/OpenAerialMap/Meeting_Apr_09,_2015)  
 
 **Project Meeting #8** - March 19, 2015   
