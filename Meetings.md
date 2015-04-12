@@ -3,6 +3,9 @@ Time may vary (check each agenda), but normally at 18:00 UTC.
 Meetings are public and open to anyone, join us on the [HOT-OSM IRC Channel](https://kiwiirc.com/client/irc.oftc.net/hot)!  
 Alternative [Web IRC Client](http://irc.openstreetmap.org) in case the first link doesn't work (select #hot channel).  
 
+**Project Meeting #9** - April 9, 2015  
+[IRC LOG](http://wiki.openstreetmap.org/wiki/OpenAerialMap/Meeting_Apr_09,_2015)  
+
 **Project Meeting #8** - March 19, 2015   
 [Agenda](https://docs.google.com/document/d/1SoOaAu8IvvO-gPGorVe_IuxucUGEXnQo_LMR6OBAbak/edit?usp=sharing)  
 [IRC LOG](http://wiki.openstreetmap.org/wiki/OpenAerialMap/Meeting_Mar_19,_2015)
