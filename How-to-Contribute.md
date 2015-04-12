@@ -1,3 +1,6 @@
+Chat with us on Gitter  
+https://gitter.im/hotosm/OpenAerialMap?  
+
 Join the discussion on the mailing list  
 https://groups.google.com/a/hotosm.org/forum/#!forum/openaerialmap
 
