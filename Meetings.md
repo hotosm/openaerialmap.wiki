@@ -5,6 +5,9 @@ Meetings are public and open to anyone, join us on [![Join the chat at https://g
 **Washington DC Project Meeting** - May 3-4, 2015  
 [Agenda](https://docs.google.com/document/d/1ArKpugJNlJwxJS8rxUJlgndMYiFYLxsPpKTsKcT-Lac/edit?usp=sharing)  
 
+**Project Meeting #10** - April 23, 2015   
+[Chat LOG](https://gitter.im/hotosm/OpenAerialMap/archives/2015/04/23)  
+
 **Project Meeting #9** - April 9, 2015  
 [Agenda](https://groups.google.com/a/hotosm.org/forum/?hl=en#!topic/openaerialmap/3r6RkrrFdZQ)  
 [IRC LOG](http://wiki.openstreetmap.org/wiki/OpenAerialMap/Meeting_Apr_09,_2015)  
