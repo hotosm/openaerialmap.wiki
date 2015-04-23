@@ -1,7 +1,6 @@
 We hold weekly project meetings on Thursday.  
 Time may vary (check each agenda), but normally at 18:00 UTC.  
-Meetings are public and open to anyone, join us on the [HOT-OSM IRC Channel](https://kiwiirc.com/client/irc.oftc.net/hot)!  
-Alternative [Web IRC Client](http://irc.openstreetmap.org) in case the first link doesn't work (select #hot channel).  
+Meetings are public and open to anyone, join us on [![Join the chat at https://gitter.im/hotosm/OpenAerialMap](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/hotosm/OpenAerialMap?)  
 
 **Washington DC Project Meeting** - May 3-4, 2015  
 [Agenda](https://docs.google.com/document/d/1ArKpugJNlJwxJS8rxUJlgndMYiFYLxsPpKTsKcT-Lac/edit?usp=sharing)  
