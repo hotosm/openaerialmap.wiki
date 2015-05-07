@@ -2,7 +2,10 @@ We hold weekly project meetings on Thursday.
 Time may vary (check each agenda), but normally at 18:00 UTC.  
 Meetings are public and open to anyone, join us on [![Join the chat at https://gitter.im/hotosm/OpenAerialMap](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/hotosm/OpenAerialMap?)  
 
-**Washington DC Project Meeting** - May 3-4, 2015  
+**Project Meeting #12** - May 7, 2015  
+[Agenda](https://docs.google.com/document/d/1VaDsdxmOhsXt8zb3oHXyGo_k2xCC1bXs_wTvf2Rw314/edit?usp=sharing)  
+
+**Washington DC Project Meeting #11** - May 3-4, 2015  
 [Agenda](https://docs.google.com/document/d/1ArKpugJNlJwxJS8rxUJlgndMYiFYLxsPpKTsKcT-Lac/edit?usp=sharing)  
 
 **Project Meeting #10** - April 23, 2015   
