@@ -2,6 +2,9 @@ We hold weekly project meetings on Thursday.
 Time may vary (check each agenda), but normally at 18:00 UTC.  
 Meetings are public and open to anyone, join us on [![Join the chat at https://gitter.im/hotosm/OpenAerialMap](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/hotosm/OpenAerialMap?)  
 
+**Project Meeting #16** - June 4, 2015  
+[Chat LOG](https://gitter.im/hotosm/OpenAerialMap/archives/2015/06/04) 
+
 **Project Meeting #15** - May 28, 2015  
 [Chat LOG](https://gitter.im/hotosm/OpenAerialMap/archives/2015/05/28)  
 
