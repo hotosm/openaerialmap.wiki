@@ -1,4 +1,4 @@
-Marked in repo as OAM PacDID v1 milestone. This page will be kept up to date on scope and key goals for the next phase of work. Discussions around key goals and progress will be separated out into a ticket and marked here.
+Marked in repo as OAM Version 2 milestone. This page will be kept up to date on scope and key goals for the next phase of work. Discussions around key goals and progress will be separated out into a ticket and marked here.
 
 Development Seed will be leading out much of this work but will list specific goals and tasks where other contributors are leading out. 
 
