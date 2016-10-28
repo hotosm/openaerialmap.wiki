@@ -7,6 +7,7 @@ Development Seed will be leading out much of this work but will list specific go
 * Documentation for setting up, configuring and managing a local OAM instance
 * Develop Docker or scripts to support configuration and deployment (of all components)
 * Allow imagery to be indexed from local filestore and geonode
+  - sample imagery: http://52.64.9.136/search/?keywords__slug__in=imagery&limit=100&offset=0
 
 ### Other OAM improvements:
 
