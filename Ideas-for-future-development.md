@@ -14,3 +14,6 @@ Develop an admin interface for managing OAM Uploader processes. This would enabl
 
 ## Integration of OAM-Catalog/Open Imagery Network with Google Cloud Storage and Microsoft Azure
 Develop code to integrate Google Cloud Storage and Microsoft Azure storage buckets into [OAM-Catalog](https://github.com/hotosm/oam-catalog). This would enable OAM-Catalog to index from Google and Microsoft buckets. Related to https://github.com/hotosm/OpenAerialMap/wiki/OAM-development-related-to-PacDID-project#oam-core. 
+
+## Integration with imagery processing tools
+Develop integrations into imagery processing tools like Pix4D or Agisoft to enable direct uploading into OAM. 
